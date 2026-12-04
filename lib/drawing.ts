@@ -7,7 +7,7 @@ import { sheetFace, stocks } from "@/lib/palette";
 import { direct, type Pattern } from "@/scene/direction";
 
 // The sheet as flat polygons, from the same fold models and the same direction file as the 3D scene.
-// Used where there is no WebGL: the fallback drawing in each chapter, the OG image and the icon.
+// Used where there is no WebGL (the fallback drawing in each chapter) and for the OG image.
 
 type Vector = [number, number, number];
 
